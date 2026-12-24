@@ -2,7 +2,7 @@
 
 ###
 
-Download the dataset to the 'datasets' folder
+Upload your data to the 'datasets' folder and update data
 
 ### Train a GTCoder
 
